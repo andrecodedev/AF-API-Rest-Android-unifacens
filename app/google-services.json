@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "438070165173",
+    "project_id": "afgpsclima",
+    "storage_bucket": "afgpsclima.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438070165173:android:1912f790302d55dc0a08fc",
+        "android_client_info": {
+          "package_name": "com.example.afgpsclima"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD85wHjm1OBiqiI1zqrtQ9uOM1zz5Y9t-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
